@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - TRM</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>TRM</h1>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Our Portfolio</h1>
+                <p class="page-subtitle">Explore our recent projects and see the quality of our work</p>
+            </div>
+        </section>
+
+        <!-- Portfolio Filter -->
+        <section class="portfolio-filter">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Grid -->
+        <section class="portfolio">
+            <div class="container">
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>E-commerce Website</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>E-commerce Platform</h3>
+                                <p>Modern online store with payment integration</p>
+                                <div class="portfolio-tech">
+                                    <span>React</span>
+                                    <span>Node.js</span>
+                                    <span>MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Fitness App</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Fitness Tracker App</h3>
+                                <p>Cross-platform mobile app for workout tracking</p>
+                                <div class="portfolio-tech">
+                                    <span>React Native</span>
+                                    <span>Firebase</span>
+                                    <span>Redux</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="design">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Banking App UI</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Banking App Design</h3>
+                                <p>Modern UI/UX design for financial application</p>
+                                <div class="portfolio-tech">
+                                    <span>Figma</span>
+                                    <span>Adobe XD</span>
+                                    <span>Prototyping</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Corporate Website</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Corporate Website</h3>
+                                <p>Professional business website with CMS</p>
+                                <div class="portfolio-tech">
+                                    <span>WordPress</span>
+                                    <span>PHP</span>
+                                    <span>MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Food Delivery App</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Food Delivery App</h3>
+                                <p>Native iOS and Android food ordering app</p>
+                                <div class="portfolio-tech">
+                                    <span>Swift</span>
+                                    <span>Kotlin</span>
+                                    <span>API Integration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="design">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Dashboard Design</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Analytics Dashboard</h3>
+                                <p>Data visualization and dashboard design</p>
+                                <div class="portfolio-tech">
+                                    <span>Sketch</span>
+                                    <span>Principle</span>
+                                    <span>Design System</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Blog Platform</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Blog Platform</h3>
+                                <p>Custom blog with advanced features</p>
+                                <div class="portfolio-tech">
+                                    <span>Vue.js</span>
+                                    <span>Express</span>
+                                    <span>PostgreSQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Social Media App</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Social Media App</h3>
+                                <p>Cross-platform social networking application</p>
+                                <div class="portfolio-tech">
+                                    <span>Flutter</span>
+                                    <span>Firebase</span>
+                                    <span>Cloud Functions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="design">
+                        <div class="portfolio-image">
+                            <div class="portfolio-placeholder">
+                                <span>Landing Page</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Landing Page Design</h3>
+                                <p>High-converting landing page design</p>
+                                <div class="portfolio-tech">
+                                    <span>Adobe Creative Suite</span>
+                                    <span>InVision</span>
+                                    <span>User Testing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="150">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="98">0</div>
+                        <div class="stat-label">Client Satisfaction %</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="5">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="24">0</div>
+                        <div class="stat-label">Team Members</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Have a Project in Mind?</h2>
+                    <p>Let's work together to create something amazing</p>
+                    <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TRM</h3>
+                    <p>Creating amazing digital experiences with modern web technologies.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@trm.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TRM. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

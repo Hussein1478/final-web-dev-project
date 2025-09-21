@@ -1,0 +1,76 @@
+# TRM Website - Images Folder
+
+This folder contains placeholder images for the TRM website.
+
+## Image Requirements
+
+For a complete website, you would typically include:
+
+### Hero Images
+- hero-main.jpg (1920x1080) - Main hero image for homepage
+- hero-about.jpg (1920x1080) - About page hero image
+- hero-services.jpg (1920x1080) - Services page hero image
+- hero-portfolio.jpg (1920x1080) - Portfolio page hero image
+- hero-contact.jpg (1920x1080) - Contact page hero image
+
+### Team Photos
+- team-john.jpg (400x400) - John Smith, Lead Developer
+- team-sarah.jpg (400x400) - Sarah Johnson, UI/UX Designer
+- team-mike.jpg (400x400) - Mike Davis, Project Manager
+
+### Portfolio Images
+- portfolio-ecommerce.jpg (600x400) - E-commerce Platform
+- portfolio-fitness.jpg (600x400) - Fitness Tracker App
+- portfolio-banking.jpg (600x400) - Banking App UI
+- portfolio-corporate.jpg (600x400) - Corporate Website
+- portfolio-food.jpg (600x400) - Food Delivery App
+- portfolio-dashboard.jpg (600x400) - Analytics Dashboard
+- portfolio-blog.jpg (600x400) - Blog Platform
+- portfolio-social.jpg (600x400) - Social Media App
+- portfolio-landing.jpg (600x400) - Landing Page Design
+
+### Icons & Graphics
+- logo.png (200x60) - Company logo
+- favicon.ico (32x32) - Website favicon
+- service-web.svg - Web development icon
+- service-mobile.svg - Mobile apps icon
+- service-design.svg - UI/UX design icon
+- service-optimization.svg - Performance optimization icon
+- service-maintenance.svg - Maintenance & support icon
+- service-marketing.svg - Digital marketing icon
+
+## Image Optimization Tips
+
+1. **Format**: Use WebP for modern browsers, with JPEG/PNG fallbacks
+2. **Compression**: Optimize images for web (aim for < 500KB per image)
+3. **Responsive**: Provide multiple sizes for different screen densities
+4. **Alt Text**: Always include descriptive alt text for accessibility
+5. **Lazy Loading**: Implement lazy loading for better performance
+
+## Free Image Resources
+
+- Unsplash (https://unsplash.com)
+- Pexels (https://www.pexels.com)
+- Pixabay (https://pixabay.com)
+- Freepik (https://www.freepik.com)
+
+## Current Implementation
+
+The website currently uses CSS gradients and placeholder divs for images. 
+Replace these with actual images by:
+
+1. Adding images to this folder
+2. Updating HTML to use <img> tags instead of placeholder divs
+3. Adding proper alt attributes for accessibility
+4. Implementing responsive image techniques
+
+Example:
+```html
+<!-- Replace this: -->
+<div class="hero-placeholder">
+    <span>Hero Image</span>
+</div>
+
+<!-- With this: -->
+<img src="images/hero-main.jpg" alt="TRM team working on modern web development" class="hero-image">
+```

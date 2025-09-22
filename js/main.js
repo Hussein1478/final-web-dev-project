@@ -1,5 +1,5 @@
 /**
- * TRM Website - Main JavaScript File
+ * ROBTECH Website - Main JavaScript File
  * Handles navigation, animations, form validation, and interactive elements
  */
 
@@ -462,7 +462,7 @@ window.addEventListener('error', function(e) {
 
 // ===== CONSOLE WELCOME MESSAGE =====
 console.log(`
-🚀 TRM Website Loaded Successfully!
+🚀 ROBTECH Website Loaded Successfully!
 
 Built with:
 - HTML5 & Semantic Markup

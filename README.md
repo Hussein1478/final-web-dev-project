@@ -1,14 +1,14 @@
-# TRM - Modern Multipage Website
+# ROBTECH - Modern Multipage Website
 
 A responsive, modern multipage website built with HTML5, CSS3, and JavaScript. Features a beautiful blue/purple gradient theme with interactive elements and smooth animations.
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://your-username.github.io/TRM) (Replace with your GitHub Pages URL)
+[View Live Demo](https://your-username.github.io/ROBTECH) (Replace with your GitHub Pages URL)
 
 ## 📋 Project Overview
 
-This project is a complete multipage website for TRM (Technology & Web Solutions), featuring:
+This project is a complete multipage website for ROBTECH (Technology & Web Solutions), featuring:
 
 - **5 Main Pages**: Home, About, Services, Portfolio, and Contact
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
@@ -28,7 +28,7 @@ This project is a complete multipage website for TRM (Technology & Web Solutions
 ## 📁 Project Structure
 
 ```
-TRM/
+ROBTECH/
 ├── index.html              # Homepage
 ├── about.html              # About page
 ├── services.html           # Services page
@@ -110,8 +110,8 @@ TRM/
 
 1. **Clone or Download** the project files
    ```bash
-   git clone https://github.com/your-username/TRM.git
-   cd TRM
+   git clone https://github.com/your-username/ROBTECH.git
+   cd ROBTECH
    ```
 
 2. **Open in Browser**
@@ -260,6 +260,6 @@ For support or questions:
 
 ---
 
-**Built with ❤️ by TRM Team**
+**Built with ❤️ by ROBTECH Team**
 
 *Last updated: September 2024*

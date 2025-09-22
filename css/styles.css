@@ -243,18 +243,56 @@ body {
     align-items: center;
 }
 
-.hero-placeholder {
+.hero-img {
     width: 100%;
     height: 400px;
-    background: var(--primary-gradient);
+    object-fit: cover;
     border-radius: var(--radius-xl);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--white);
-    font-size: var(--font-size-xl);
-    font-weight: 600;
     box-shadow: var(--shadow-xl);
+    transition: transform 0.3s ease;
+}
+
+.hero-img:hover {
+    transform: scale(1.02);
+}
+
+/* Responsive images */
+@media (max-width: 768px) {
+    .hero-img {
+        height: 300px;
+    }
+    
+    .portfolio-img {
+        height: 200px;
+    }
+    
+    .about-img {
+        height: 300px;
+    }
+    
+    .member-img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-img {
+        height: 250px;
+    }
+    
+    .portfolio-img {
+        height: 180px;
+    }
+    
+    .about-img {
+        height: 250px;
+    }
+    
+    .member-img {
+        width: 80px;
+        height: 80px;
+    }
 }
 
 /* ===== FEATURES SECTION ===== */
@@ -356,18 +394,17 @@ body {
     margin-bottom: var(--spacing-md);
 }
 
-.about-placeholder {
+.about-img {
     width: 100%;
     height: 400px;
-    background: var(--primary-gradient);
+    object-fit: cover;
     border-radius: var(--radius-xl);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--white);
-    font-size: var(--font-size-xl);
-    font-weight: 600;
     box-shadow: var(--shadow-xl);
+    transition: transform 0.3s ease;
+}
+
+.about-img:hover {
+    transform: scale(1.02);
 }
 
 /* ===== TEAM SECTION ===== */
@@ -399,17 +436,19 @@ body {
     margin-bottom: var(--spacing-lg);
 }
 
-.member-placeholder {
+.member-img {
     width: 120px;
     height: 120px;
-    background: var(--primary-gradient);
     border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    object-fit: cover;
     margin: 0 auto;
-    font-size: 3rem;
+    display: block;
     box-shadow: var(--shadow-lg);
+    transition: transform 0.3s ease;
+}
+
+.member-img:hover {
+    transform: scale(1.05);
 }
 
 .team-member h3 {
@@ -654,16 +693,15 @@ body {
     overflow: hidden;
 }
 
-.portfolio-placeholder {
+.portfolio-img {
     width: 100%;
     height: 100%;
-    background: var(--primary-gradient);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--white);
-    font-size: var(--font-size-lg);
-    font-weight: 600;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover .portfolio-img {
+    transform: scale(1.05);
 }
 
 .portfolio-overlay {

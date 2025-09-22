@@ -1,6 +1,6 @@
-# TRM Website - Images Folder
+# ROBTECH Website - Images Folder
 
-This folder contains placeholder images for the TRM website.
+This folder contains placeholder images for the ROBTECH website.
 
 ## Image Requirements
 
@@ -14,9 +14,9 @@ For a complete website, you would typically include:
 - hero-contact.jpg (1920x1080) - Contact page hero image
 
 ### Team Photos
-- team-john.jpg (400x400) - John Smith, Lead Developer
-- team-sarah.jpg (400x400) - Sarah Johnson, UI/UX Designer
-- team-mike.jpg (400x400) - Mike Davis, Project Manager
+- team-hussein.jpg (400x400) - Hussein Roba, Lead Developer
+- team-sarah.jpg (400x400) - Sarah Hussein, UI/UX Designer
+- team-mascuud.jpg (400x400) - Mascuud Caabdi, Project Manager
 
 ### Portfolio Images
 - portfolio-ecommerce.jpg (600x400) - E-commerce Platform
@@ -72,5 +72,5 @@ Example:
 </div>
 
 <!-- With this: -->
-<img src="images/hero-main.jpg" alt="TRM team working on modern web development" class="hero-image">
+<img src="images/hero-main.jpg" alt="ROBTECH team working on modern web development" class="hero-image">
 ```
